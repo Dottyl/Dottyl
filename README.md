@@ -8,6 +8,7 @@ Based in Vietnam (`UTC+7`) · Open to **100% Remote** roles worldwide *(APAC / U
 ### Core Technical Stack
 
 - **Languages:** `Python` · `C#` · `C++` · `GDScript` · `JavaScript` · `SQL`
+- **Backend, API & Data:** `FastAPI`, `SQLAlchemy 2.0`, `Alembic`, `Pydantic v2`, `MySQL`, `SQLite`, `Docker Compose`, Async Task Orchestration & `Idempotency-Key` APIs
 - **Game & Cross-Platform Engineering:** `Godot 4` (`4.x–4.7.2`, Android & HTML5/WebAssembly), `Unity`, Custom `AudioWorklets`, Android Lifecycle / JNI (`Java`), `AdMob` (`UMP/GDPR`, `app-ads.txt`), `Google Play Billing`
 - **Mathematics, Simulation & Solvers:** `NumPy`, `SciPy`, `SymPy`, `Matplotlib`, Kinematics & Differential Equations, Numerical Optimization, A* & 64-Bit Bitboard Search, Monte Carlo Balance Simulation
 - **Quality & Workflow:** Automated Headless Testing (`pytest`, Godot CLI suites), GitHub Actions CI, Hardware Memory & Frame-Time Profiling, Git
@@ -18,6 +19,7 @@ Based in Vietnam (`UTC+7`) · Open to **100% Remote** roles worldwide *(APAC / U
 
 | Repository | CI / Status | Stack | Highlights |
 |---|---|---|---|
+| **[fastapi-async-job-hub](https://github.com/Dottyl/fastapi-async-job-hub)** | [![Backend CI](https://github.com/Dottyl/fastapi-async-job-hub/actions/workflows/ci.yml/badge.svg)](https://github.com/Dottyl/fastapi-async-job-hub/actions/workflows/ci.yml) | `Python`, `FastAPI`, `SQLAlchemy 2.0`, `MySQL`, `Alembic`, `Docker` | Async task orchestration & SQL analytics API: Repository Pattern, `Idempotency-Key` SHA-256 replay/conflict detection, exponential backoff retries, append-only audit trail, Ruff + Alembic + `pytest` CI. |
 | **[godot-game-architecture-kit](https://github.com/Dottyl/godot-game-architecture-kit)** | [![Godot CI](https://github.com/Dottyl/godot-game-architecture-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/Dottyl/godot-game-architecture-kit/actions/workflows/ci.yml) | `Godot 4.7.2`, `GDScript` | 6 decoupled production modules extracted from shipping games: async `LazyCode` loader, `HMAC-SHA256` atomic `SaveStore`, zero-orphan `NodePool`, WCAG 2.1 RGB theme solver, immutable `Resource` configs & signal FSM (`51` headless assertions). |
 | **[robotics-math-sim-python](https://github.com/Dottyl/robotics-math-sim-python)** | [![Python CI](https://github.com/Dottyl/robotics-math-sim-python/actions/workflows/ci.yml/badge.svg)](https://github.com/Dottyl/robotics-math-sim-python/actions/workflows/ci.yml) | `Python`, `NumPy`, `SciPy`, `SymPy`, `Matplotlib`, `pytest` | Planar N-link manipulator FK/IK (analytic 2R + adaptive Damped Least Squares), Yoshikawa manipulability ellipses, C² quintic planning, closed-loop `RK45` ODE tracking (`0.008 mm` max error), and exact symbolic Jacobian verification (`21` tests). |
 | **[patternfall-web](https://github.com/Dottyl/patternfall-web)** | **[Play Live →](https://dottyl.github.io/patternfall-web/)** | `Godot 4`, `WebAssembly`, `AudioWorklets` | Solo-developed spatial block puzzle featuring a 3D `5×5×5` Cube mode, 64-bit bitboard search, and custom single-threaded WebAssembly audio pipeline. |
